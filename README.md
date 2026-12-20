@@ -2,8 +2,10 @@
 Dashboard made fictional for BNCC Techspire 2026 Task
 
 Persona: [Owner]
+
 Pertanyaan bisnis yang ingin dijawab dashboard ini: [Cabang dan bulan mana yang laba kotornya
 paling besar? Apakah margin stabil?]
+
 Keputusan yang akan saya usulkan di rapat: [Cabang mana yang diprioritaskan (atau
 dievaluasi) tahun 2027?]
 
